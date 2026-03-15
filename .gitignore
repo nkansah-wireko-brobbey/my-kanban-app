@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.env/
+venv/
+env/
+
+# Project metadata and packaging
+*.egg-info/
+
+# Django stuff:
+*.log
+*.pot
+local_settings.py
+db.sqlite3
+/media/
+
+# IDE specific files
+.vscode/
+.idea/
+
+# Operating System files
+.DS_Store
+
